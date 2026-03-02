@@ -1,0 +1,598 @@
+{
+  "juego": "3 millones de...",
+  "descripcion": "El juego donde todos tenemos la posta",
+  "creditos": "Marti Liporace - 2026",
+  "mazos": {
+    "crisis": [
+      {
+        "id": "c1",
+        "titulo": "Invasión de Cotorras",
+        "descripcion": "Están desmantelando la antena del Palacio Salvo para hacer un nido. ¿Cómo evitamos que se caiga el edificio sin extinguir a las aves?",
+        "cat": "Bizarro"
+      },
+      {
+        "id": "c2",
+        "titulo": "El Meteorito de Durazno",
+        "descripcion": "Cayó una piedra espacial y las vacas ahora caminan en dos patas y exigen derechos laborales. ¿Cuarentena o asado mutante?",
+        "cat": "Mitos"
+      },
+      {
+        "id": "c3",
+        "titulo": "Bizcochos de Grasa Prohibidos",
+        "descripcion": "El MSP prohíbe los bizcochos de grasa por el colesterol nacional. La policía incauta panaderías. ¿Cómo organizamos el mercado negro?",
+        "cat": "Cotidianeidad"
+      },
+      {
+        "id": "c4",
+        "titulo": "La Rambla con Peaje",
+        "descripcion": "Una empresa privada compró la Rambla y cobra por mirar el río. ¿Defendemos el acceso o celebramos la inversión privada?",
+        "cat": "Política"
+      },
+      {
+        "id": "c5",
+        "titulo": "El Maracanazo Inverso",
+        "descripcion": "Brasil ofrece pagar la deuda externa si Uruguay se deja golear en el Centenario. ¿Vendemos la gloria o el futuro económico?",
+        "cat": "Fútbol"
+      },
+      {
+        "id": "c6",
+        "titulo": "Tesoro del Lussich",
+        "descripcion": "Aparece un mapa pirata y medio Maldonado está excavando jardines ajenos. ¿Cómo regulamos la fiebre del oro?",
+        "cat": "Historia"
+      },
+      {
+        "id": "c7",
+        "titulo": "La Aurora y los Aliens",
+        "descripcion": " un portal se tragó a los turistas y las embajadas de sus países reclaman a Uruguay en La Haya: ¿Qué estrategia tomamos para la defensa?",
+        "cat": "Mitos"
+      },
+      {
+        "id": "c8",
+        "titulo": "Yerba Agotada",
+        "descripcion": "Un hongo mató la cosecha de yerba y no queda ni un paquete en el país. El síndrome de abstinencia es total. ¿Cómo mantenemos la paz?",
+        "cat": "Cotidianeidad"
+      },
+      {
+        "id": "c9",
+        "titulo": "El Pozo con Nombre",
+        "descripcion": "Un bache en el centro es tan viejo que los vecinos le festejaron el cumple de 15 y plantaron un ombú adentro. ¿Se queda o se tapa?",
+        "cat": "Cotidianeidad"
+      },
+      {
+        "id": "c10",
+        "titulo": "Cianobacterias Mutantes",
+        "descripcion": "El agua de la playa está tan verde que los turistas salen brillando en la oscuridad. ¿Lo vendemos como 'turismo radioactivo'?",
+        "cat": "Cotidianeidad"
+      },
+      {
+        "id": "c11",
+        "titulo": "Se cayó el sistema",
+        "descripcion": "La Intendencia perdió todos los registros de deudas. Nadie debe nada, pero no hay plata para sueldos. ¿Cómo recaudamos ahora?",
+        "cat": "Burocracia"
+      },
+      {
+        "id": "c12",
+        "titulo": "Gatitos en el Parlamento",
+        "descripcion": "Gatos ocuparon las bancas y no dejan entrar a los legisladores. ¿Los dejamos?",
+        "cat": "Política"
+      },
+      {
+        "id": "c13",
+        "titulo": "El Obelisco Inclinado",
+        "descripcion": "El Obelisco se ladeó 15 grados hacia la izquierda. Dicen que es un mensaje político. ¿Lo enderezamos o lo dejamos como la Torre de Pisa?",
+        "cat": "Historia"
+      },
+      {
+        "id": "c14",
+        "titulo": "Petróleo en el Parque Rodó",
+        "descripcion": "Brota crudo del lago. Somos ricos pero el olor a nafta no deja dormir. ¿Mudamos el parque o nos volvemos una monarquía petrolera?",
+        "cat": "Bizarro"
+      },
+      {
+        "id": "c15",
+        "titulo": "Canguro en Carrasco",
+        "descripcion": "Un canguro escapó y está boxeando con los maleteros en el Aeropuerto. Ningún vuelo sale. ¿Quién se sube al ring?",
+        "cat": "Bizarro"
+      },
+      {
+        "id": "c16",
+        "titulo": "Huelga de Canillitas",
+        "descripcion": "Nadie vende diarios ni revistas. El país no sabe qué pasó en la última semana. ¿Cómo inventamos las noticias para que nadie entre en pánico?",
+        "cat": "Historia"
+      },
+      {
+        "id": "c17",
+        "titulo": "Leña Húmeda Vecinal",
+        "descripcion": "Un vecino hace asado con leña verde todos los domingos y tapa el barrio de humo. ¿Conflicto diplomático o mediación forzosa?",
+        "cat": "Cotidianeidad"
+      },
+      {
+        "id": "c18",
+        "titulo": "La Cápsula de 1826",
+        "descripcion": "Abren una cápsula histórica y dice que Uruguay le pertenece a un Club de Bochas de La Teja. ¿Entregamos las llaves del país?",
+        "cat": "Historia"
+      },
+      {
+        "id": "c19",
+        "titulo": "Okupas de Jardín",
+        "descripcion": "Cientos de carpinchos se mudaron a los jardines de los barrios privados de Canelones. Ya se comieron las petunias y ahora van por la piscina. ¿Convivencia pacífica o desalojo por la fuerza?",
+        "cat": "Bizarro"
+      },
+      {
+        "id": "c20",
+        "titulo": "Emergencia de Hielo",
+        "descripcion": "40 grados y queda una sola bolsa de hielo en todo el país. ¿Quién se la queda?",
+        "cat": "Cotidianeidad"
+      },
+      {
+        "id": "c21",
+        "titulo": "Murgas Clandestinas",
+        "descripcion": "Prohibieron el Carnaval por ruidos molestos. Hay tablados secretos en sótanos. ¿Los denunciamos o nos sumamos?",
+        "cat": "Cotidianeidad"
+      },
+      {
+        "id": "c22",
+        "titulo": "Chinches Verdes",
+        "descripcion": "Millones de chinches verdes entraron a los servidores del Estado y se comieron los cables. ¿Cómo recuperamos los datos?",
+        "cat": "Burocracia"
+      },
+      {
+        "id": "c23",
+        "titulo": "Feriado de Cobro",
+        "descripcion": "Decretan feriado justo el día de cobro y los cajeros no tienen plata. Saqueos de pan flauta inminentes. ¿Cómo calmamos a la fiera?",
+        "cat": "Burocracia"
+      },
+      {
+        "id": "c24",
+        "titulo": "Torta Polenta",
+        "descripcion": "No hay más harina para tortas fritas, solo polenta. ¿Cómo convencemos al pueblo de que la torta polenta es el nuevo orgullo nacional?",
+        "cat": "Cotidianeidad"
+      },
+      {
+        "id": "c25",
+        "titulo": "Selección sin DT",
+        "descripcion": "El DT renunció por un tuit. ¿Ponemos a un bot de IA o al que grite más fuerte en la tribuna?",
+        "cat": "Fútbol"
+      },
+      {
+        "id": "c26",
+        "titulo": "Aduana Trancada",
+        "descripcion": "Tu paquete de China tiene un 'tornillo prohibido' y quedó retenido. ¿Cómo coimeamos al sistema con bizcochos?",
+        "cat": "Burocracia"
+      },
+      {
+        "id": "c27",
+        "titulo": "Corte de Agua en Ducha",
+        "descripcion": "Corte masivo de OSE justo cuando tenés shampoo en los ojos. ¿Cómo salís de esta situación con dignidad?",
+        "cat": "Cotidianeidad"
+      },
+      {
+        "id": "c28",
+        "titulo": "Fantasma del Salvo",
+        "descripcion": "Se mudó a un complejo de viviendas y no deja dormir a los vecinos con el ruido de las cadenas. ¿Exorcismo o asamblea de copropietarios?",
+        "cat": "Mitos"
+      },
+      {
+        "id": "c29",
+        "titulo": "Puente Flotante Roto",
+        "descripcion": "El puente se fue flotando hacia Argentina. Quedamos aislados. ¿Cruzamos en bote o declaramos la independencia del departamento?",
+        "cat": "Bizarro"
+      },
+      {
+        "id": "c30",
+        "titulo": "Falta de Termos",
+        "descripcion": "Un barco con termos Stanley se hundió. El mercado negro pide 10 mil pesos por un termo usado. ¿Cómo cebamos ahora?",
+        "cat": "Cotidianeidad"
+      },
+      {
+        "id": "c31",
+        "titulo": "Cambio de Sentido",
+        "descripcion": "Mañana todas las calles del país cambian de sentido sin aviso. El caos es total. ¿Cómo ordenamos el tránsito?",
+        "cat": "Burocracia"
+      },
+      {
+        "id": "c32",
+        "titulo": "El Gaucho Ninja",
+        "descripcion": "Un hombre vestido de gaucho está haciendo parkour por los techos de la Ciudad Vieja recuperando carteras robadas. ¿Héroe o amenaza?",
+        "cat": "Bizarro"
+      },
+      {
+        "id": "c33",
+        "titulo": "Invasión de Lagartas",
+        "descripcion": "Vuelven las lagartas peludas y se comen las banderas de los mástiles. ¿Con qué las combatimos?",
+        "cat": "Historia"
+      },
+      {
+        "id": "c34",
+        "titulo": "Duelo de Ministros",
+        "descripcion": "Dos ministros se retan a duelo con pistolas en el Parque Batlle como en 1920. ¿Los dejamos o los mandamos a terapia de grupo?",
+        "cat": "Política"
+      },
+      {
+        "id": "c35",
+        "titulo": "Shopping de Camellos",
+        "descripcion": "Quieren demoler el Estadio para un shopping de lujo árabe. ¿Aceptamos los petrodólares?",
+        "cat": "Fútbol"
+      }
+    ],
+    "chapas": [
+      {
+        "id": "h1",
+        "titulo": "Ingeniero de Alambre",
+        "poder": "Si tu idea es la más barata, nadie puede tirarte Retrucos."
+      },
+      {
+        "id": "h2",
+        "titulo": "Libertario de Teclado",
+        "poder": "Si decís 'O sea, digamos' o 'Casta', tus puntos de la ronda valen doble."
+      },
+      {
+        "id": "h3",
+        "titulo": "DT de la C",
+        "poder": "Podés obligar a un rival a terminar su idea en 5 segundos (Charla técnica)."
+      },
+      {
+        "id": "h4",
+        "titulo": "El Facho (Nostálgico)",
+        "poder": "Estado de Sitio: 30 segundos de silencio obligatorio para el resto mientras hablás."
+      },
+      {
+        "id": "h5",
+        "titulo": "Bolche de Comité",
+        "poder": "Paro General: Podés saltar el turno de cualquier jugador en esta ronda."
+      },
+      {
+        "id": "h6",
+        "titulo": "Chofer de Cutcsa",
+        "poder": "Al fondo que hay lugar: Movés a un jugador al final de la cola de oradores."
+      },
+      {
+        "id": "h7",
+        "titulo": "Mozo Antiguo",
+        "poder": "Derecho de Admisión: Anulás un Retruco que te hayan tirado a vos."
+      },
+      {
+        "id": "h8",
+        "titulo": "Escribano con Timbre",
+        "poder": "Si el rival no usa palabras de más de 4 sílabas, su idea queda anulada."
+      },
+      {
+        "id": "h9",
+        "titulo": "Vecina Vigilante",
+        "poder": "Yo vi todo: Obligás a un rival a mostrar su mano de cartas."
+      },
+      {
+        "id": "h10",
+        "titulo": "Murguista Crítico",
+        "poder": "Retirada: Si decís tu solución rimando, tu voto final vale triple."
+      },
+      {
+        "id": "h11",
+        "titulo": "Economista de Almacén",
+        "poder": "Si mencionás el precio de la leche, ganás un punto de Humo extra."
+      },
+      {
+        "id": "h12",
+        "titulo": "Filósofo de Parada",
+        "poder": "Podés usar una frase poética sin sentido para ganar 15 segundos extra."
+      },
+      {
+        "id": "h13",
+        "titulo": "Técnico de PC 'el lunes'",
+        "poder": "Obligás a todos a descartar sus Retrucos y robar nuevos."
+      },
+      {
+        "id": "h14",
+        "titulo": "Psicólogo de Peluquería",
+        "poder": "Cualquier crítica que te hagan la devolvés con: '¿Y a vos qué te pasa con eso?'."
+      },
+      {
+        "id": "h15",
+        "titulo": "Trapito (Cuidador)",
+        "poder": "Al final de la ronda, le robás 1 ficha de Humo al ganador."
+      },
+      {
+        "id": "h16",
+        "titulo": "Influencer Saludable",
+        "poder": "Si alguien te grita, ese jugador pierde 1 punto de Humo por 'tóxico'."
+      },
+      {
+        "id": "h17",
+        "titulo": "Indignado de Twitter",
+        "poder": "Anulás la votación de la ronda: nadie suma puntos por esta crisis."
+      },
+      {
+        "id": "h18",
+        "titulo": "Eterno Estudiante",
+        "poder": "Asamblea: Podés hablar 30 segundos extra sin que nadie pueda interrumpir."
+      },
+      {
+        "id": "h19",
+        "titulo": "Vendedor del Chuy",
+        "poder": "Podés intentar comprarle el voto a alguien ofreciéndole un Retruco."
+      },
+      {
+        "id": "h20",
+        "titulo": "Relator de Radio",
+        "poder": "Tu discurso debe ser gritado. Si lo hacés, ganás el favor del público."
+      },
+      {
+        "id": "h21",
+        "titulo": "Curandera de Cuerito",
+        "poder": "Si adivinás la chapa de otro en secreto, le robás 2 fichas de Humo."
+      },
+      {
+        "id": "h22",
+        "titulo": "Ex-jugador de Meniscos",
+        "poder": "Interrumpís a cualquiera para contar una anécdota de 'su época'."
+      },
+      {
+        "id": "h23",
+        "titulo": "Socio Vitalicio",
+        "poder": "Tu voto vale por dos porque pagás la cuota hace 50 años."
+      },
+      {
+        "id": "h24",
+        "titulo": "Arquitecto del 'No'",
+        "poder": "Si encontrás un error lógico en otro, ese jugador no puede votar."
+      },
+      {
+        "id": "h25",
+        "titulo": "Poeta de Servilleta",
+        "poder": "Tu solución debe ser una metáfora. Si nadie la entiende, ganás igual."
+      },
+      {
+        "id": "h26",
+        "titulo": "Turista Argentino",
+        "poder": "Decís que todo es 're lindo'. Los demás no pueden tratarte mal."
+      },
+      {
+        "id": "h27",
+        "titulo": "Joven que se va a Australia",
+        "poder": "Tu solución es 'apagar la luz'. Terminás la ronda antes de tiempo."
+      },
+      {
+        "id": "h28",
+        "titulo": "Viajero de 1950",
+        "poder": "Ignorás cualquier solución que mencione Internet o Apps."
+      },
+      {
+        "id": "h29",
+        "titulo": "Dueño de Kiosco",
+        "poder": "No tenés cambio: Podés pagar tus deudas de Humo en la próxima ronda."
+      },
+      {
+        "id": "h30",
+        "titulo": "Parrillero Sommelier",
+        "poder": "Obligás a todos a escucharte mientras 'hacés el fuego'."
+      },
+      {
+        "id": "h31",
+        "titulo": "Militante de la Nueva Política",
+        "poder": "Si usás la palabra 'Sinergia', robás un Retruco del mazo."
+      },
+      {
+        "id": "h32",
+        "titulo": "Sindicalista",
+        "poder": "Ocupación: Te quedás con el turno de otro jugador."
+      },
+      {
+        "id": "h33",
+        "titulo": "Canchero de Fútbol 5",
+        "poder": "Podés expulsar a un jugador de la votación por 'juego brusco'."
+      },
+      {
+        "id": "h34",
+        "titulo": "Taxista Radio-operador",
+        "poder": "Tu opinión sobre geopolítica te da inmunidad ante Retrucos 'porteños'."
+      },
+      {
+        "id": "h35",
+        "titulo": "Guardavidas de Invierno",
+        "poder": "Esperás a que pase la tormenta: No hablás esta ronda pero no perdés puntos."
+      },
+      {
+        "id": "h36",
+        "titulo": "Dueño de Ciber",
+        "poder": "Hackeás el sistema: Podés cambiar tu Chapa a mitad de la ronda."
+      },
+      {
+        "id": "h37",
+        "titulo": "Tío Inversor",
+        "poder": "Prometés criptomonedas: Si perdés, el ganador no recibe sus puntos hasta el final."
+      },
+      {
+        "id": "h38",
+        "titulo": "Músico de Peatonal",
+        "poder": "Armonía: Todos deben votar al mismo jugador obligatoriamente."
+      },
+      {
+        "id": "h39",
+        "titulo": "Especialista Secreto",
+        "poder": "Tenés la posta pero no la decís. Ganás puntos por misterio."
+      },
+      {
+        "id": "h40",
+        "titulo": "Peón Baqueano",
+        "poder": "Sentencia definitiva: Tu última palabra cierra el debate, nadie puede responder."
+      },
+      {
+        "id": "h41",
+        "titulo": "Panelista de Tarde",
+        "poder": "Escándalo: Obligás a un rival a cambiar su solución por una más polémica."
+      },
+      {
+        "id": "h42",
+        "titulo": "CM Estresado",
+        "poder": "Hashtag: Si tu solución se vuelve 'viral' (3 votos), ganás el doble."
+      },
+      {
+        "id": "h43",
+        "titulo": "Cualquier Uruguayo",
+        "poder": "Termo bajo el brazo: No tenés poder pero tenés razón siempre."
+      },
+      {
+        "id": "h44",
+        "titulo": "Cobrador de Morosos",
+        "poder": "Presión: Obligás a alguien a darte una ficha de Humo para dejarlo hablar."
+      },
+      {
+        "id": "h45",
+        "titulo": "Jardinero de Raíz",
+        "poder": "Poda: Eliminás una palabra del vocabulario de un rival en esta ronda."
+      }
+    ],
+    "retrucos": [
+      {
+        "id": "r1",
+        "titulo": "¡Aflojale al tinto!",
+        "efecto": "El orador debe hablar arrastrando las palabras."
+      },
+      {
+        "id": "r2",
+        "titulo": "¿Y a vos quién te conoce?",
+        "efecto": "El orador se calla si nadie más lo avala en 3 segundos."
+      },
+      {
+        "id": "r3",
+        "titulo": "¡Andá a la cancha, bobo!",
+        "efecto": "Anula el poder especial de la chapa del orador."
+      },
+      {
+        "id": "r4",
+        "titulo": "Fuente: De los deseos",
+        "efecto": "El orador debe admitir que inventó todo y dar un dato más falso."
+      },
+      {
+        "id": "r5",
+        "titulo": "¡Mirá que tengo un primo...!",
+        "efecto": "Robás el turno y contás una anécdota superadora."
+      },
+      {
+        "id": "r6",
+        "titulo": "¡A vos te pagan!",
+        "efecto": "El orador debe defender su honestidad durante 10 segundos."
+      },
+      {
+        "id": "r7",
+        "titulo": "¡Pará, pará, pará!",
+        "efecto": "Pausa el tiempo para hacer una pregunta incómoda."
+      },
+      {
+        "id": "r8",
+        "titulo": "Hablame en difícil",
+        "efecto": "Obligás al orador a usar términos técnicos imposibles."
+      },
+      {
+        "id": "r9",
+        "titulo": "Traducilo al boliche",
+        "efecto": "Obligás al orador a explicar todo como si estuviera en un mostrador."
+      },
+      {
+        "id": "r10",
+        "titulo": "Cortala que me aburro",
+        "efecto": "El orador tiene 10 segundos para redondear o pierde el turno."
+      },
+      {
+        "id": "r11",
+        "titulo": "¡Eso es re porteño!",
+        "efecto": "El orador debe pedir perdón y decir algo bien uruguayo."
+      },
+      {
+        "id": "r12",
+        "titulo": "¿Qué dice el público?",
+        "efecto": "Votación rápida a mitad del turno: si pierde, se calla."
+      },
+      {
+        "id": "r13",
+        "titulo": "¡Bajá un cambio!",
+        "efecto": "El orador debe terminar su discurso susurrando."
+      },
+      {
+        "id": "r14",
+        "titulo": "Fijate el VAR",
+        "efecto": "El orador debe repetir su última frase en cámara lenta."
+      },
+      {
+        "id": "r15",
+        "titulo": "Cortina de Humo",
+        "efecto": "Cambiás la crisis actual por una nueva a mitad del debate."
+      },
+      {
+        "id": "r16",
+        "titulo": "Pasame el mate",
+        "efecto": "El orador debe cebar un mate imaginario a todos antes de seguir."
+      },
+      {
+        "id": "r17",
+        "titulo": "La hora, juez",
+        "efecto": "Le quedan solo 5 segundos de reloj."
+      },
+      {
+        "id": "r18",
+        "titulo": "¿Y el título?",
+        "efecto": "Debe inventar el nombre de su universidad en 3 segundos."
+      },
+      {
+        "id": "r19",
+        "titulo": "Se te enfrió el asado",
+        "efecto": "El orador pierde el hilo; los demás pueden distraerlo."
+      },
+      {
+        "id": "r20",
+        "titulo": "Poné los fideos",
+        "efecto": "Obligás al orador a dar su conclusión épica ahora mismo."
+      },
+      {
+        "id": "r21",
+        "titulo": "¡Andá a laburar!",
+        "efecto": "Inhabilita el poder de chapa del rival por el resto de la ronda."
+      },
+      {
+        "id": "r22",
+        "titulo": "Dato oficial",
+        "efecto": "Inventás una cifra falsa y el orador debe usarla a favor de otros."
+      },
+      {
+        "id": "r23",
+        "titulo": "Esa idea es vieja",
+        "efecto": "Descalificás la propuesta por ser 'de la otra administración'."
+      },
+      {
+        "id": "r24",
+        "titulo": "Falta el sello",
+        "efecto": "Si no menciona una oficina pública, su idea no es válida."
+      },
+      {
+        "id": "r25",
+        "titulo": "Hablemos en plural",
+        "efecto": "El orador debe decir 'Nosotros' en cada frase."
+      },
+      {
+        "id": "r26",
+        "titulo": "La culpa es del juez",
+        "efecto": "Anula los puntos de Humo de esta ronda para todos."
+      },
+      {
+        "id": "r27",
+        "titulo": "¡Ta, mañana vemos!",
+        "efecto": "Se pospone la crisis; los puntos se acumulan para la próxima."
+      },
+      {
+        "id": "r28",
+        "titulo": "¿Y vos dónde estabas?",
+        "efecto": "Genera un silencio incómodo de 5 segundos que le saca tiempo."
+      },
+      {
+        "id": "r29",
+        "titulo": "Bo, ¡Vamo' arriba!",
+        "efecto": "Obligás al orador a terminar cada frase con una arenga de DT."
+      },
+      {
+        "id": "r30",
+        "titulo": "TikTok dice lo contrario",
+        "efecto": "Desacreditás al orador con una fuente totalmente absurda."
+      }
+    ]
+  }
+}
